@@ -10,16 +10,29 @@ import {
   FaJava,
   FaPython,
   FaNodeJs,
-  FaFigma
+  FaDocker,
+  FaDatabase,
+  FaBrain,
+  FaServer,
+  FaCode
 } from "react-icons/fa";
 
 import {
   SiMysql,
-  SiMongodb,
+  SiPostgresql,
+  SiSqlite,
   SiExpress,
   SiTailwindcss,
-  SiFirebase, 
-  SiFlask
+  SiFlask,
+  SiFastapi,
+  SiStreamlit,
+  SiVercel,
+  SiRender,
+  SiPostman,
+  SiScikitlearn,
+  SiGooglegemini,
+  SiSqlalchemy,
+  SiC
 } from "react-icons/si";
 
 function Skills() {
@@ -27,67 +40,95 @@ function Skills() {
     <section className="skills" id="skills">
 
       <div className="section-header">
-
         <h2 className="skills-title">
-            Tech Stack
+          Tech Stack
         </h2>
 
         <p className="skills-subtitle">
-            Technologies & Tools I work with
+          Technologies & Tools I work with
         </p>
-
       </div>
 
       <div className="bento-grid">
 
+        {/* Frontend */}
         <div className="bento-card large">
-          <h3>Frontend</h3>
+          <h3>Frontend Development</h3>
 
           <div className="icons">
-            <span><FaReact /> React</span>
+            <span><FaReact /> React.js</span>
             <span><FaHtml5 /> HTML5</span>
             <span><FaCss3Alt /> CSS3</span>
             <span><FaJs /> JavaScript</span>
-            <span><SiTailwindcss /> Tailwind</span>
+            <span><SiTailwindcss /> Tailwind CSS</span>
+            <span><SiStreamlit /> Streamlit</span>
           </div>
         </div>
 
+        {/* Programming Languages */}
         <div className="bento-card">
-          <h3>Languages</h3>
+          <h3>Programming Languages</h3>
 
           <div className="icons">
-            <span><FaJava /> Java</span>
             <span><FaPython /> Python</span>
+            <span><FaJava /> Java</span>
+            <span><FaJs /> JavaScript</span>
+            <span><SiC /> C</span>
+            <span><FaCode /> C#</span>
+            <span><FaDatabase /> SQL</span>
           </div>
         </div>
 
+        {/* Backend */}
         <div className="bento-card">
-          <h3>Backend</h3>
+          <h3>Backend Development</h3>
 
           <div className="icons">
-            <span><FaNodeJs /> Node.js</span>
-            <span><SiExpress /> Express</span>
+            <span><SiFastapi /> FastAPI</span>
             <span><SiFlask /> Flask</span>
+            <span><FaNodeJs /> Node.js</span>
+            <span><SiExpress /> Express.js</span>
+            <span><FaServer /> REST APIs</span>
           </div>
         </div>
 
+        {/* Databases */}
         <div className="bento-card">
-          <h3>Database</h3>
+          <h3>Databases & ORM</h3>
 
           <div className="icons">
             <span><SiMysql /> MySQL</span>
-            <span><SiMongodb /> MongoDB</span>
-            <span><SiFirebase /> Firebase</span>
+            <span><SiPostgresql /> PostgreSQL</span>
+            <span><SiSqlite /> SQLite</span>
+            <span><SiSqlalchemy /> SQLAlchemy</span>
           </div>
         </div>
 
+        {/* AI and ML */}
+        <div className="bento-card">
+          <h3>AI & Machine Learning</h3>
+
+          <div className="icons">
+            <span><SiGooglegemini /> Gemini API</span>
+            <span><SiScikitlearn /> Scikit-learn</span>
+            <span><FaBrain /> Generative AI</span>
+            <span><FaBrain /> Machine Learning</span>
+            <span><FaBrain /> Deep Learning</span>
+          </div>
+        </div>
+
+        {/* Tools and Deployment */}
         <div className="bento-card large">
-          <h3>Tools</h3>
+          <h3>Tools & Deployment</h3>
 
           <div className="icons">
             <span><FaGitAlt /> Git</span>
             <span><FaGithub /> GitHub</span>
-            <span><FaFigma /> Figma</span>
+            <span><FaDocker /> Docker</span>
+            <span><SiVercel /> Vercel</span>
+            <span><SiRender /> Render</span>
+            <span><SiPostman /> Postman</span>
+            <span><FaCode /> VS Code</span>
           </div>
         </div>
 
