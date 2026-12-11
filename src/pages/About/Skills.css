@@ -1,283 +1,141 @@
-.skills{
-    width:100%;
-    padding:90px 8%;
-    padding-top: 40px;
+import "./Skills.css";
+
+import {
+  FaHtml5,
+  FaCss3Alt,
+  FaJs,
+  FaReact,
+  FaGitAlt,
+  FaGithub,
+  FaJava,
+  FaPython,
+  FaNodeJs,
+  FaDocker,
+  FaDatabase,
+  FaBrain,
+  FaServer,
+  FaCode
+} from "react-icons/fa";
+
+import {
+  SiMysql,
+  SiPostgresql,
+  SiSqlite,
+  SiExpress,
+  SiTailwindcss,
+  SiFlask,
+  SiFastapi,
+  SiStreamlit,
+  SiVercel,
+  SiRender,
+  SiPostman,
+  SiScikitlearn,
+  SiGooglegemini,
+  SiSqlalchemy,
+  SiC
+} from "react-icons/si";
+
+function Skills() {
+  return (
+    <section className="skills" id="skills">
+
+      <div className="section-header">
+        <h2 className="skills-title">
+          Tech Stack
+        </h2>
+
+        <p className="skills-subtitle">
+          Technologies & Tools I work with
+        </p>
+      </div>
+
+      <div className="bento-grid">
+
+        {/* Frontend */}
+        <div className="bento-card large">
+          <h3>Frontend Development</h3>
+
+          <div className="icons">
+            <span><FaReact /> React.js</span>
+            <span><FaHtml5 /> HTML5</span>
+            <span><FaCss3Alt /> CSS3</span>
+            <span><FaJs /> JavaScript</span>
+            <span><SiTailwindcss /> Tailwind CSS</span>
+            <span><SiStreamlit /> Streamlit</span>
+          </div>
+        </div>
+
+        {/* Programming Languages */}
+        <div className="bento-card">
+          <h3>Programming Languages</h3>
+
+          <div className="icons">
+            <span><FaPython /> Python</span>
+            <span><FaJava /> Java</span>
+            <span><FaJs /> JavaScript</span>
+            <span><SiC /> C</span>
+            <span><FaCode /> C#</span>
+            <span><FaDatabase /> SQL</span>
+          </div>
+        </div>
+
+        {/* Backend */}
+        <div className="bento-card">
+          <h3>Backend Development</h3>
+
+          <div className="icons">
+            <span><SiFastapi /> FastAPI</span>
+            <span><SiFlask /> Flask</span>
+            <span><FaNodeJs /> Node.js</span>
+            <span><SiExpress /> Express.js</span>
+            <span><FaServer /> REST APIs</span>
+          </div>
+        </div>
+
+        {/* Databases */}
+        <div className="bento-card">
+          <h3>Databases & ORM</h3>
+
+          <div className="icons">
+            <span><SiMysql /> MySQL</span>
+            <span><SiPostgresql /> PostgreSQL</span>
+            <span><SiSqlite /> SQLite</span>
+            <span><SiSqlalchemy /> SQLAlchemy</span>
+          </div>
+        </div>
+
+        {/* AI and ML */}
+        <div className="bento-card">
+          <h3>AI & Machine Learning</h3>
+
+          <div className="icons">
+            <span><SiGooglegemini /> Gemini API</span>
+            <span><SiScikitlearn /> Scikit-learn</span>
+            <span><FaBrain /> Generative AI</span>
+            <span><FaBrain /> Machine Learning</span>
+            <span><FaBrain /> Deep Learning</span>
+          </div>
+        </div>
+
+        {/* Tools and Deployment */}
+        <div className="bento-card large">
+          <h3>Tools & Deployment</h3>
+
+          <div className="icons">
+            <span><FaGitAlt /> Git</span>
+            <span><FaGithub /> GitHub</span>
+            <span><FaDocker /> Docker</span>
+            <span><SiVercel /> Vercel</span>
+            <span><SiRender /> Render</span>
+            <span><SiPostman /> Postman</span>
+            <span><FaCode /> VS Code</span>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+  );
 }
 
-.section-header{
-    text-align: center;
-
-    margin-bottom: 60px;
-}
- 
-.skills-title{
-
-    font-size:54px;
-
-    color:#050505;
-
-    margin-bottom:15px;
-
-    font-family:"Cinzel", serif;
-
-}
-
-.skills-subtitle{
-    
-    color:#33322f;
-
-    font-size:17px;
-
-    max-width:650px;
-
-    margin:auto;
-
-    line-height:1.7;
-
-}
-
-.bento-grid{
-
-    max-width:1100px;
-    height: 500px;
-    margin:auto;
-
-    display:grid;
-
-    grid-template-columns:repeat(2,1fr);
-
-    gap:22px;
-
-}
-
-.bento-card{
-
-    background:#1a1a1a;
-
-    border:1px solid rgba(255,255,255,.08);
-
-    border-radius:24px;
-
-    padding:20px;
-
-    transition:.35s;
-
-    cursor:pointer;
-
-}
-
-.large{
-
-    grid-column:span 2;
-
-}
-
-.bento-card:hover{
-
-    transform:translateY(-8px);
-
-    border-color:#8f8f8f;
-
-    box-shadow:
-
-    0 0 25px rgba(255,255,255,.12),
-
-    0 0 50px rgba(255,255,255,.05);
-
-}
-
-.bento-card h3{
-
-    color:white;
-
-    margin-bottom:20px;
-
-    font-size:24px;
-
-}
-
-.icons{
-
-    display:flex;
-
-    flex-wrap:wrap;
-
-    gap:15px;
-
-}
-
-.icons span{
-
-    position: relative;
-
-    background:#222;
-
-    border:1px solid rgba(255,255,255,.05);
-
-    border-radius:50px;
-
-    padding:12px 18px;
-
-    color:#ddd;
-
-    display:flex;
-
-    align-items:center;
-
-    gap:10px;
-
-    transition:all .35s ease;
-
-    font-size:15px;
-
-    overflow:hidden;
-
-}
-
-.icons span svg{
-
-    font-size:22px;
-
-}
-
-.icons span:hover{
-
-    color:#fff;
-
-    background:#2c2c2c;
-
-    transform:translateY(-5px) scale(1.05);
-
-    border-color:rgba(255,255,255,.35);
-
-    box-shadow:
-    0 0 10px rgba(255,255,255,.15),
-    0 0 25px rgba(255,255,255,.10),
-    inset 0 0 15px rgba(255,255,255,.05);
-
-}
-
-@media (max-width:992px){
-
-.skills{
-
-    padding:80px 5%;
-
-}
-
-.skills-title{
-
-    font-size:46px;
-
-}
-
-.skills-subtitle{
-
-    font-size:16px;
-
-}
-
-.bento-grid{
-
-    grid-template-columns:1fr;
-
-    max-width:700px;
-
-    height:auto;
-
-}
-
-.large{
-
-    grid-column:auto;
-    min-height:220px;
-
-}
-
-.bento-card{
-
-    padding:22px;
-    min-height: 180px;
-
-}
-
-.bento-card h3{
-
-    font-size:22px;
-
-}
-
-}
-/*MOBILE*/
-
-@media (max-width:768px){
-
-.skills{
-
-    padding:70px 20px;
-
-}
-
-.skills-title{
-
-    font-size:38px;
-
-}
-
-.skills-subtitle{
-
-    font-size:15px;
-
-}
-
-.section-header{
-
-    margin-bottom:40px;
-
-}
-
-.bento-grid{
-
-    gap:18px;
-
-}
-
-.bento-card{
-
-    padding:18px;
-    min-height: 180px;
-    border-radius:18px;
-
-}
-
-.bento-card h3{
-
-    text-align:center;
-
-    font-size:20px;
-
-}
-
-.icons{
-
-    justify-content:center;
-
-    gap:12px;
-
-}
-
-.icons span{
-
-    padding:10px 16px;
-
-    font-size:14px;
-
-}
-
-.icons span svg{
-
-    font-size:18px;
-
-}
-
-}
+export default Skills;
