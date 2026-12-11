@@ -75,7 +75,7 @@ const projects = [
   title: "MemoryMesh AI",
   img: img8,
   desc: "AI-powered knowledge management platform with conflict detection, confidence scoring, knowledge graphs, and citation-based intelligent question answering.",
-  skills: ["Python", "FastAPI", "React.js", "PostgreSQL", "SQLAlchemy", "Gemini API", "Docker"],
+  skills: ["PostgreSQL", "SQLAlchemy", "Docker"],
   github: "https://github.com/VivekSumanx17/MemoryMesh-AI",
   live: "https://memory-mesh-ai.vercel.app/"
 }
