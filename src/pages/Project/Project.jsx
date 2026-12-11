@@ -7,6 +7,7 @@ import img4 from "../../assets/aqi.png";
 import img5 from "../../assets/portfolio.png";
 import img6 from "../../assets/smurf.png";
 import img7 from "../../assets/quiz.png";
+import img8 from "../../assets/memorymesh.png";
 
 const projects = [
 
@@ -69,7 +70,15 @@ const projects = [
     skills: ["Java", "Swing", "MySQL"],
     github: "https://github.com/VivekSumanx17/Quiz_System_GUI_based"
     // live: "https://your-live-demo.com"
-  }
+  },
+  {
+  title: "MemoryMesh AI",
+  img: img8,
+  desc: "AI-powered knowledge management platform with conflict detection, confidence scoring, knowledge graphs, and citation-based intelligent question answering.",
+  skills: ["Python", "FastAPI", "React.js", "PostgreSQL", "SQLAlchemy", "Gemini API", "Docker"],
+  github: "https://github.com/VivekSumanx17/MemoryMesh-AI",
+  live: "https://memory-mesh-ai.vercel.app/"
+}
   
 
   
